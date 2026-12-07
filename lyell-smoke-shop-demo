@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lyell Avenue Smoke Shop | Rochester, NY</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #0c0c0f; color: #f1f1f1; }
+    .glass {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+
+  <!-- Header -->
+  <header class="border-b border-white/10 py-5 px-5">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight">Lyell Avenue Smoke Shop</h1>
+        <p class="text-xs text-white/50 mt-0.5">Rochester, NY</p>
+      </div>
+      <div class="text-right text-sm">
+        <p class="text-white/70">Open Daily</p>
+        <p class="font-medium">9:00 AM – 12:00 AM</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-5 py-10 space-y-14">
+
+    <!-- Hero -->
+    <section class="text-center space-y-4">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+        Local Smoke Shop<br>
+        <span class="text-amber-400">Wide Selection • In-Store Only</span>
+      </h2>
+      <p class="text-white/60 max-w-xl mx-auto text-sm sm:text-base">
+        Rolling papers, wraps, glass, trays, lighters, accessories, and more.  
+        No online sales. Come see us in person.
+      </p>
+    </section>
+
+    <!-- Categories Grid -->
+    <section>
+      <h3 class="text-lg font-semibold mb-5 text-white/80">What We Carry</h3>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Rolling Papers & Cones</p>
+          <p class="text-xs text-white/50 mt-1">RAW, OCB, Elements, Vibes…</p>
+        </div>
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Wraps & Leaf</p>
+          <p class="text-xs text-white/50 mt-1">Backwoods, Game, King Palm…</p>
+        </div>
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Glass & Silicone</p>
+          <p class="text-xs text-white/50 mt-1">Trays, containers, tools</p>
+        </div>
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Lighters & Torches</p>
+          <p class="text-xs text-white/50 mt-1">Clipper, torch, novelty</p>
+        </div>
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Hookah & Accessories</p>
+          <p class="text-xs text-white/50 mt-1">Kits, tips, filters</p>
+        </div>
+        <div class="glass rounded-2xl p-4 text-center">
+          <p class="font-medium">Snacks & More</p>
+          <p class="text-xs text-white/50 mt-1">Everyday convenience items</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery (replace src with your actual uploaded filenames) -->
+    <section>
+      <h3 class="text-lg font-semibold mb-5 text-white/80">Inside the Shop</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <!-- Replace these with the real filenames you uploaded -->
+        <img src="photo1.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+        <img src="photo2.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+        <img src="photo3.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+        <img src="photo4.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+        <img src="photo5.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+        <img src="photo6.jpg" alt="Shop display" class="rounded-xl object-cover w-full h-40 sm:h-48" />
+      </div>
+      <p class="text-xs text-white/40 mt-3 text-center">Photos for demonstration purposes only</p>
+    </section>
+
+    <!-- Policies -->
+    <section class="glass rounded-2xl p-6 text-center">
+      <h3 class="font-semibold mb-3">Store Policies</h3>
+      <p class="text-sm text-white/70 leading-relaxed">
+        No Checks • No Exchange • No Refunds<br>
+        All Sales Final
+      </p>
+    </section>
+
+    <!-- Contact (placeholder) -->
+    <section class="text-center space-y-2">
+      <p class="text-white/50 text-sm">Located on Lyell Avenue, Rochester, NY</p>
+      <p class="text-lg font-medium">Phone number coming soon</p>
+      <p class="text-xs text-white/40 mt-4">This is a demonstration page only.<br>Not an official website of the business.</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
